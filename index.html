@@ -43,6 +43,7 @@ nav .yr{justify-self:end;font-family:"Inter Tight";font-size:14px;color:var(--mu
 .hero{display:grid;grid-template-columns:minmax(0,.66fr) minmax(0,1.6fr)}
 .intro{border-right:1px solid var(--line);display:flex;flex-direction:column;gap:22px}
 .intro>div{display:flex;flex-direction:column;gap:22px}
+.intro>.meta{display:grid}
 .hero .team{padding:clamp(20px,2.6vw,36px)}
 .hero h1{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:clamp(60px,6.5vw,118px);letter-spacing:-.06em;line-height:.86;will-change:transform}
 .hero h1 em{font-style:normal;font-family:"Young Serif",Georgia,serif;font-weight:400;letter-spacing:-.03em;color:var(--vio)}
@@ -81,7 +82,7 @@ nav .yr{justify-self:end;font-family:"Inter Tight";font-size:14px;color:var(--mu
 .intro>div>*:nth-child(2){animation-delay:.08s}.intro>div>*:nth-child(3){animation-delay:.16s}.intro>div>*:nth-child(4){animation-delay:.24s}.intro>.meta{animation-delay:.3s}
 .team{gap:14px}
 /* desktop: cap card width by viewport height so both rows fit on the first screen */
-@media(min-width:1001px){.hero.wrap{max-width:none;border-inline:0}.hero .team{align-content:start;justify-content:center;grid-template-columns:repeat(4,minmax(0,calc((100dvh - 250px)*.4)));padding-top:clamp(18px,2vw,28px)}.hero .intro{gap:14px;padding-block:min(48px,3.5dvh)}.intro>div{gap:min(18px,1.8dvh)}.hero h1{font-size:min(clamp(60px,6.5vw,118px),10dvh)}.hero .lead{font-size:min(19px,2.2dvh)}.hero .cta{padding-block:min(14px,1.4dvh)}.intro .meta{padding-top:14px;gap:12px 24px}.meta .adv img{width:44px;height:44px}.meta .adv{grid-template-columns:44px minmax(0,1fr) auto}}
+@media(min-width:1001px){.hero.wrap{max-width:none;border-inline:0}.hero .team{align-content:start;justify-content:center;grid-template-columns:repeat(4,minmax(0,calc((100dvh - 250px)*.4)));padding-top:clamp(18px,2vw,28px)}.hero .intro{gap:14px;padding-block:min(48px,3.5dvh)}.intro>div{gap:min(18px,1.8dvh)}.hero h1{font-size:min(clamp(60px,6.5vw,118px),10dvh)}.hero .lead{font-size:min(19px,2.2dvh)}.hero .cta{padding-block:min(14px,1.4dvh)}.hero .ctas{flex-wrap:nowrap}.hero .cta.gh{padding-inline:min(14px,1.4dvh)}.hero .cta.gh span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.hero .cta.gh svg{width:20px;height:20px}.intro .meta{padding-top:14px;gap:12px 24px}.meta .adv img{width:44px;height:44px}.meta .adv{grid-template-columns:44px minmax(0,1fr) auto}}
 .team .card{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
 .team .card span{font-size:clamp(13px,1.2vw,16px);padding:7px 11px;left:10px;right:auto;bottom:10px}
 .team .card i{width:34px;height:34px;top:10px;right:10px}
@@ -329,7 +330,7 @@ html:has(dialog[open]){overflow:hidden}
       <span class="lbl">Grupo 05 · Turma 26 · Inteli</span>
       <h1 id="h1">The <em>Velops</em></h1>
       <p class="lead">Sete estudantes do Inteli, de cursos diferentes, que construíram com a JLL uma plataforma IoT para gestão de facilities.</p>
-      <div class="ctas"><a class="cta" href="#projeto">Ver o projeto ↓</a><a class="cta gh" href="https://github.com/aniashhh/jll-iot-facilities" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Código no GitHub</a></div>
+      <div class="ctas"><a class="cta" href="#projeto">Ver o projeto ↓</a><a class="cta gh" href="https://github.com/aniashhh/jll-iot-facilities" target="_blank" rel="noopener" aria-label="Código no GitHub" title="Código no GitHub"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Código no GitHub</span></a></div>
       </div>
       <div class="meta">
         <div><span>Parceiro</span><img class="jll" src="img/jll.svg" alt="JLL"></div>
