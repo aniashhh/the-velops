@@ -130,6 +130,7 @@ nav .yr{justify-self:end;font-family:"Inter Tight";font-size:14px;color:var(--mu
 .stage:active{cursor:grabbing}
 .stage canvas{width:100%;height:100%;display:block}
 .stage .hint{position:absolute;left:12px;bottom:12px;font-family:"Inter Tight";font-size:13px;background:#fff;border:1px solid var(--line);padding:5px 12px;border-radius:99px;pointer-events:none}
+.stage .zm{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:6px}.stage .zm button{width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--line);font-size:20px;line-height:1;display:grid;place-items:center}.stage .zm button:hover{border-color:var(--vio);color:var(--vio)}
 .stage .tag{position:absolute;transform:translate(-50%,-140%);background:var(--vio);color:#fff;font-family:"Inter Tight";font-size:13px;font-weight:600;padding:6px 10px;border-radius:10px;pointer-events:none;white-space:nowrap;transition:opacity .2s}
 .parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}
 .parts button{display:flex;gap:10px;align-items:flex-start;text-align:left;border:1px solid var(--line);background:#fff;border-radius:14px;padding:12px;min-height:56px;transition:border-color .2s,background .2s}
@@ -345,7 +346,7 @@ html:has(dialog[open]){overflow:hidden}
 
 <section id="sprints">
   <div class="wrap row split">
-    <aside class="pad"><span class="lbl">(Sprints)</span><span class="pill">5 sprints</span></aside>
+    <aside class="pad"><span class="pill">5 sprints</span></aside>
     <div class="pad">
       <h2>Quem fez o quê, sprint a sprint</h2>
       <p class="lead" style="margin-top:14px">O módulo foi dividido em cinco sprints de duas semanas. Escolha uma para ver no que cada integrante trabalhou, segundo os cards do GitLab do grupo.</p>
@@ -360,7 +361,7 @@ html:has(dialog[open]){overflow:hidden}
 
 <section id="projeto">
   <div class="wrap row split">
-    <aside class="pad"><span class="lbl">(Projeto)</span><span class="pill">JLL</span></aside>
+    <aside class="pad"><span class="pill">JLL</span></aside>
     <div class="pad">
       <h2>O desafio que a JLL trouxe</h2>
       <p class="lead" style="margin-top:18px">A JLL é uma das maiores empresas de serviços imobiliários do mundo, e a gestão de facilities é sua principal fonte de receita. Só a área de Workplace Management administra cerca de 264 mil sites.</p>
@@ -379,7 +380,7 @@ html:has(dialog[open]){overflow:hidden}
   </div>
 
   <div class="wrap row split">
-    <aside class="pad"><span class="lbl">(Como funciona)</span><span class="pill">4 passos</span></aside>
+    <aside class="pad"><span class="pill">4 passos</span></aside>
     <div class="pad">
       <h2>Do sensor ao painel</h2>
       <div class="flow">
@@ -393,12 +394,13 @@ html:has(dialog[open]){overflow:hidden}
   </div>
 
   <div class="wrap row split">
-    <aside class="pad"><span class="lbl">(Protótipo 3D)</span><span class="pill">6 peças</span></aside>
+    <aside class="pad"><span class="pill">6 peças</span></aside>
     <div class="pad lab">
       <div class="stage" id="stage" aria-label="Modelo 3D interativo do nó de sensores. Arraste para girar.">
         <canvas id="cv"></canvas>
         <div class="tag" id="tag" style="opacity:0"></div>
         <span class="hint" id="hint">Arraste para girar</span>
+        <div class="zm"><button type="button" id="zin" aria-label="Aproximar">+</button><button type="button" id="zout" aria-label="Afastar">−</button></div>
       </div>
       <div>
         <h2 style="font-size:clamp(28px,3.4vw,40px)">O nó de bancada, peça por peça</h2>
@@ -409,7 +411,7 @@ html:has(dialog[open]){overflow:hidden}
   </div>
 
   <div class="wrap row split">
-    <aside class="pad"><span class="lbl">(Fotos reais)</span><span class="pill">06</span></aside>
+    <aside class="pad"><span class="pill">06</span></aside>
     <div class="pad">
       <div class="galbar"><h2>Da protoboard ao painel</h2><div class="arrows"><button id="gp" aria-label="Foto anterior">←</button><button id="gn" aria-label="Próxima foto">→</button></div></div>
       <div class="gal" id="gal" tabindex="0" aria-label="Galeria do projeto"></div>
@@ -417,7 +419,7 @@ html:has(dialog[open]){overflow:hidden}
   </div>
 
   <div class="wrap row split">
-    <aside class="pad"><span class="lbl">(Para quem)</span><span class="pill">3 perfis</span></aside>
+    <aside class="pad"><span class="pill">3 perfis</span></aside>
     <div class="pad">
       <h2>Uma tela para cada pessoa do prédio</h2>
       <div class="who">
@@ -429,7 +431,7 @@ html:has(dialog[open]){overflow:hidden}
   </div>
 
   <div class="wrap row split">
-    <aside class="pad"><span class="lbl">(Entregas)</span><span class="pill">v0.4</span></aside>
+    <aside class="pad"><span class="pill">v0.4</span></aside>
     <div class="pad">
       <h2>Dez semanas, quatro versões</h2>
       <div class="tl">
@@ -444,7 +446,7 @@ html:has(dialog[open]){overflow:hidden}
 
 <section id="modulo">
   <div class="wrap row split">
-    <aside class="pad"><span class="lbl">(Inteli)</span><span class="pill">desde 2019</span></aside>
+    <aside class="pad"><span class="pill">desde 2019</span></aside>
     <div class="pad">
       <div class="inteli"><img src="img/inteli.png" alt="Inteli"><span>Instituto de Tecnologia e Liderança</span></div>
       <h2>Uma faculdade que ensina construindo</h2>
@@ -459,7 +461,7 @@ html:has(dialog[open]){overflow:hidden}
   </div>
 
   <div class="wrap row split">
-    <aside class="pad"><span class="lbl">(Módulo 4)</span><span class="pill">IoT</span></aside>
+    <aside class="pad"><span class="pill">IoT</span></aside>
     <div class="pad">
       <h2>O caminho até o Módulo 4</h2>
       <p class="lead" style="margin-top:14px">O primeiro ano tem currículo comum a todos os cursos, e cada módulo trabalha um tipo diferente de solução.</p>
@@ -490,7 +492,7 @@ html:has(dialog[open]){overflow:hidden}
 
 <section id="obrigado">
   <div class="wrap row split">
-    <aside class="pad"><span class="lbl">(Agradecimentos)</span><span class="pill">06</span></aside>
+    <aside class="pad"><span class="pill">06</span></aside>
     <div class="pad">
       <h2>Obrigado aos professores do módulo</h2>
       <p class="lead" style="margin-top:16px">Este projeto também é deles. Cada um acompanhou o grupo em uma frente do Módulo 4, das aulas às revisões de sprint.</p>
@@ -830,7 +832,19 @@ if(window.THREE){
   const fit=()=>{const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};
   const ro=new ResizeObserver(fit);ro.observe(stage);
   stage.style.cursor='default';
-  stage.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,ty,tx];pointerDown=[e.clientX,e.clientY];pointerMoved=false;stage.setPointerCapture(e.pointerId)});
+  // zoom: pinça com dois dedos e botões +/−
+  const setZoom=z=>{cam.zoom=Math.max(.8,Math.min(2.6,z));cam.updateProjectionMatrix();idle=0};
+  $('zin').addEventListener('click',()=>setZoom(cam.zoom*1.25));$('zout').addEventListener('click',()=>setZoom(cam.zoom/1.25));
+  const pts=new Map();let pinch=null;
+  const twoInfo=()=>{const [a,b]=[...pts.values()];return{d:Math.hypot(a[0]-b[0],a[1]-b[1]),x:(a[0]+b[0])/2,y:(a[1]+b[1])/2}};
+  // com dois dedos o navegador não rola nem dá zoom na página; um dedo na vertical continua rolando a página
+  stage.addEventListener('touchstart',e=>{if(e.touches.length>1)e.preventDefault()},{passive:false});
+  stage.addEventListener('touchmove',e=>{if(e.touches.length>1)e.preventDefault()},{passive:false});
+  stage.addEventListener('pointerdown',e=>{if(e.target.closest('.zm'))return;pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===2){const i=twoInfo();pinch={d:i.d,z:cam.zoom,x:i.x,y:i.y,ty,tx};drag=null;pointerMoved=true}},true);
+  stage.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);if(pinch&&pts.size===2){const i=twoInfo();setZoom(pinch.z*i.d/pinch.d);ty=pinch.ty+(i.x-pinch.x)*.009;tx=Math.max(-.65,Math.min(.4,pinch.tx+(i.y-pinch.y)*.006));e.stopImmediatePropagation()}},true);
+  const endPt=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=null};
+  stage.addEventListener('pointerup',endPt,true);stage.addEventListener('pointercancel',endPt,true);
+  stage.addEventListener('pointerdown',e=>{if(pinch||e.target.closest('.zm'))return;drag=[e.clientX,e.clientY,ty,tx];pointerDown=[e.clientX,e.clientY];pointerMoved=false;stage.setPointerCapture(e.pointerId)});
   stage.addEventListener('pointermove',e=>{
     if(drag){const dx=e.clientX-drag[0],dy=e.clientY-drag[1];if(Math.sqrt(dx*dx+dy*dy)>6)pointerMoved=true;ty=drag[2]+dx*.009;tx=Math.max(-.65,Math.min(.4,drag[3]+dy*.006));idle=0}
     if(!drag){// hover cursor
@@ -839,15 +853,16 @@ if(window.THREE){
       ray.setFromCamera(mouse,cam);const all=[];Object.values(parts).forEach(gr=>ray.intersectObject(gr,true,all));
       stage.style.cursor=all.length?'pointer':'default'}});
   stage.addEventListener('pointerup',e=>{
-    if(!pointerMoved&&pointerDown){
+    if(!pointerMoved&&pointerDown&&!e.target.closest('.zm')){
       mouse.x=(e.clientX-cv.getBoundingClientRect().left)/cv.clientWidth*2-1;
       mouse.y=-(e.clientY-cv.getBoundingClientRect().top)/cv.clientHeight*2+1;
       ray.setFromCamera(mouse,cam);const hits=[];Object.entries(parts).forEach(([k,gr])=>{const r=[];ray.intersectObject(gr,true,r);if(r.length)hits.push({k,d:r[0].distance})});
       if(hits.length){hits.sort((a,b)=>a.d-b.d);selectPiece(hits[0].k)}}
-    drag=null});
+    drag=null;pointerDown=null});
   stage.addEventListener('pointercancel',()=>drag=null);
   $('parts').addEventListener('click',e=>{const b=e.target.closest('button');if(b)selectPiece(b.dataset.k)});
   let vis=false;if(still){dropDone=true;dropKeys.forEach(k=>parts[k].position.y=0)}const io=new IntersectionObserver(es=>{vis=es[0].isIntersecting;if(vis)last=performance.now()});io.observe(stage);
+  if(matchMedia('(pointer:coarse)').matches)$('hint').textContent='Arraste para girar · pinça para zoom';
   const loop=t=>{
     requestAnimationFrame(loop);if(!vis)return;
     const dt=Math.min(.05,(t-last)/1000);last=t;idle+=dt;
