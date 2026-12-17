@@ -59,6 +59,7 @@ nav .yr{justify-self:end;font-family:"Inter Tight";font-size:14px;color:var(--mu
 .meta .adv svg{width:15px;height:15px;fill:currentColor}
 .cta{align-self:flex-start;display:inline-flex;gap:10px;align-items:center;background:var(--ink);color:#fff;text-decoration:none;padding:14px 22px;border-radius:99px;font-family:"Inter Tight";font-weight:600;transition:background .25s}
 .cta:hover{background:var(--vio)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}.cta.gh{background:#fff;color:var(--ink);border:1px solid var(--line)}.cta.gh:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
 .team{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-content:center}
 .team .head{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
 .card{position:relative;aspect-ratio:4/5;border:0;padding:0;border-radius:var(--r);overflow:hidden;background:var(--soft);text-align:left;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
@@ -328,7 +329,7 @@ html:has(dialog[open]){overflow:hidden}
       <span class="lbl">Grupo 05 · Turma 26 · Inteli</span>
       <h1 id="h1">The <em>Velops</em></h1>
       <p class="lead">Sete estudantes do Inteli, de cursos diferentes, que construíram com a JLL uma plataforma IoT para gestão de facilities.</p>
-      <a class="cta" href="#projeto">Ver o projeto ↓</a>
+      <div class="ctas"><a class="cta" href="#projeto">Ver o projeto ↓</a><a class="cta gh" href="https://github.com/aniashhh/jll-iot-facilities" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Código no GitHub</a></div>
       </div>
       <div class="meta">
         <div><span>Parceiro</span><img class="jll" src="img/jll.svg" alt="JLL"></div>
